@@ -11,6 +11,7 @@ Todo lo que se publica está en `public/` (HTML y CSS sin compilación).
 | `/chipbeat/` | Página de Chip Beat |
 | `/chipbeat/privacidad.html` | Política de privacidad de Chip Beat (URL para Google Play) |
 | `/app-ads.txt` | Verificación de AdMob |
+| `/sitemap.xml`, `/robots.txt` | Mapa del sitio para los buscadores (actualiza `lastmod` al cambiar una página) |
 
 ## Servidor
 
