@@ -1,5 +1,6 @@
 # Bloques para /opt/projects/caddy/Caddyfile (Caddy común, network_mode: host).
 imegames.com {
+    encode zstd gzip
     reverse_proxy 127.0.0.1:8082
 }
 
